@@ -1,0 +1,84 @@
+{
+  "skill_description": "XXD Panel 323｜White-Line Emblem: keeps the photo and draws its subject as one small handmade brand emblem in a thin white monoline, like the sign of an independent plant shop, café, craft studio or lifestyle brand — a simplified, natural outline in chalk or paint-marker style with slight wobble, weight changes and uneven coverage, at most a few small colour touches. It sits on a quiet tactile ground such as warm wood grain, handmade paper or natural fibre paper with real texture and slight wear; a soft natural palette of warm wood, off-white, plant green, mist blue, soft coral and pale yellow; small in wide space, with a very short brand-style word in a small elegant modern type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-323 or asks for a white-line botanical emblem, chalk-marker logo or hand-drawn shop sign from a photo.",
+  "short_description": "白线徽记：把照片主体用一根会抖的白色单线画在木纹或手工纸底上，像小店的原创标识",
+  "zh-CN": {
+    "name": "白线徽记",
+    "tagline": "保留原照片，把主体用一根白色单线画在有质感的底上，像一家小店的标识。",
+    "look": "照片保持原样，设计部分用一根细细的白线勾出主体的简化轮廓，像粉笔或马克笔画的，有轻微抖动、粗细变化和不匀的覆盖，最多带几小块颜色，不填满。底不是白纸，而是低调的触感材料，比如暖色木纹、手工纸或天然纤维纸，看得见真实纹理、轻微磨损和颜料痕迹。颜色自然柔和：暖木色、米白、植物绿、雾蓝、柔珊瑚、浅黄。徽记小，周围留出呼吸空间；旁边一个极短的品牌式小字，用细小优雅的现代字体。",
+    "traits": ["植物徽记", "白色单线", "粉笔笔触", "触觉底", "品牌标记"],
+    "good": [
+      "轮廓清楚、适合一笔勾出的主体：一盆龟背竹、一只咖啡杯、一片银杏叶、一把椅子",
+      "植物、咖啡、手作相关的照片：花店门口、手冲咖啡、陶艺工作台",
+      "想做成小店招牌、包装贴纸、菜单或名片标识的照片"
+    ],
+    "poor": [
+      "需要大面积颜色或厚重填色才好看的照片：彩虹、夜景灯光、色彩丰富的花海",
+      "细节密、线条多的照片，用一根白线会画乱：整座城市、复杂机械",
+      "想要完美矢量 Logo、卡通、3D 或厚涂插画的需求"
+    ]
+  },
+  "en": {
+    "name": "White-Line Emblem",
+    "tagline": "Keeps your photo and draws the subject in one white line on a textured ground, like the sign of a small shop.",
+    "look": "The photo stays as it is. The design traces a simplified outline of the subject in one thin white line, as if drawn in chalk or paint marker, with a slight wobble, changes in weight and uneven coverage, and at most a few small touches of colour, never filled in. The ground is not white paper but a quiet tactile material such as warm wood grain, handmade paper or natural fibre paper, with real texture, slight wear and traces of paint. Colours are natural and soft: warm wood, off-white, plant green, mist blue, soft coral and pale yellow. The emblem is small with room to breathe, beside one very short brand-style word in a small, elegant modern type.",
+    "traits": ["Botanical emblem", "White monoline", "Chalk stroke", "Tactile ground", "Brand mark"],
+    "good": [
+      "Subjects with a clean outline that suits a single line: a monstera in a pot, a coffee cup, a ginkgo leaf, a chair",
+      "Photos about plants, coffee or handcraft: a flower-shop doorway, pour-over coffee, a pottery bench",
+      "Photos you want as a shop sign, a packaging sticker, a menu or a business-card mark"
+    ],
+    "poor": [
+      "Photos that need large areas of colour or heavy fill: rainbows, city lights at night, fields of colourful flowers",
+      "Photos dense with detail and lines, which a single white line turns into a tangle: a whole city, complex machinery",
+      "Wanting a perfect vector logo, cartoon, 3D or a thickly painted illustration"
+    ]
+  },
+  "ja": {
+    "name": "白い線のエンブレム",
+    "tagline": "写真はそのままに、主役を質感のある地に白い一本線で描き、小さなお店の看板のようにします。",
+    "look": "写真はそのまま残し、デザイン側は主役の簡略な輪郭を細い白線一本でなぞります。チョークやペイントマーカーで描いたように少し揺れ、太さが変わり、のりにむらがあり、色はあっても小さく数か所だけで、塗りつぶしません。地は白い紙ではなく、温かな木目、手漉き紙、天然繊維の紙など控えめな手ざわりの素材で、本物の質感、わずかな擦れ、絵の具の跡が見えます。色は自然で柔らかく、木の色、生成り、植物の緑、霧のような青、柔らかなコーラル、淡い黄です。エンブレムは小さく、周りに息をつく余白があり、横にブランド表記のようなごく短い一語を、小さく上品なモダン書体で添えます。",
+    "traits": ["植物のエンブレム", "白い一本線", "チョークの筆致", "手ざわりの地", "ブランドマーク"],
+    "good": [
+      "一本線でなぞりやすい、輪郭のはっきりした主役：鉢植えのモンステラ、コーヒーカップ、イチョウの葉、椅子",
+      "植物、コーヒー、手仕事にまつわる写真：花屋の店先、ハンドドリップ、陶芸の作業台",
+      "お店の看板、パッケージのシール、メニュー、名刺のマークにしたい写真"
+    ],
+    "poor": [
+      "大きな色面や厚い塗りで映える写真：虹、夜景の光、色とりどりの花畑",
+      "細部や線が多く、白い一本線だと絡まってしまう写真：街全体、複雑な機械",
+      "完璧なベクターロゴ、キャラクター、3D、厚塗りのイラストを求める場合"
+    ]
+  },
+  "ko": {
+    "name": "흰 선 엠블럼",
+    "tagline": "원래 사진은 그대로 두고, 주인공을 질감 있는 바탕 위에 흰 선 하나로 그려 작은 가게 간판처럼 만듭니다.",
+    "look": "사진은 그대로 두고, 디자인 쪽은 주인공의 단순한 윤곽을 가는 흰 선 하나로 따라 그립니다. 분필이나 페인트 마커로 그린 듯 살짝 흔들리고 굵기가 달라지며 칠이 고르지 않고, 색은 있어도 작게 몇 군데뿐 면을 채우지 않습니다. 바탕은 흰 종이가 아니라 따뜻한 나뭇결, 한지 같은 수제 종이, 천연 섬유 종이 같은 차분한 촉감 재료로, 실제 질감과 살짝 닳은 흔적, 물감 자국이 보입니다. 색은 자연스럽고 부드럽게 나무색, 미색, 식물 초록, 안개 낀 파랑, 부드러운 코랄, 연노랑을 씁니다. 엠블럼은 작고 둘레에 숨 쉴 여백이 있으며, 옆에 브랜드 표기 같은 아주 짧은 한 단어를 작고 단정한 현대 서체로 붙입니다.",
+    "traits": ["식물 엠블럼", "흰 단선", "분필 필치", "촉감 있는 바탕", "브랜드 마크"],
+    "good": [
+      "한 줄로 그리기 좋은 윤곽이 분명한 주인공: 화분 속 몬스테라, 커피잔, 은행잎, 의자",
+      "식물, 커피, 수공예와 관련된 사진: 꽃집 앞, 핸드드립 커피, 도예 작업대",
+      "가게 간판, 포장 스티커, 메뉴판, 명함 마크로 쓰고 싶은 사진"
+    ],
+    "poor": [
+      "넓은 색면이나 두꺼운 채색이 있어야 살아나는 사진: 무지개, 야경 불빛, 알록달록한 꽃밭",
+      "세부와 선이 많아 흰 선 하나로는 엉켜 버리는 사진: 도시 전체, 복잡한 기계",
+      "완벽한 벡터 로고, 캐릭터, 3D, 두껍게 칠한 일러스트를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "شعار الخط الأبيض",
+    "tagline": "يحتفظ بصورتك ويرسم عنصرها بخط أبيض واحد على خلفية ذات ملمس، كلافتة متجر صغير.",
+    "look": "تبقى الصورة كما هي، ويتتبّع التصميم خطاً خارجياً مبسّطاً للعنصر بخط أبيض رفيع واحد، كأنه مرسوم بالطباشير أو بقلم طلاء، فيه ارتعاش خفيف وتفاوت في السماكة وتغطية غير متساوية، مع لمسات لونية صغيرة قليلة في أقصى حد ومن دون ملء. الخلفية ليست ورقاً أبيض بل خامة ملموسة هادئة كعروق الخشب الدافئة أو الورق اليدوي أو ورق الألياف الطبيعية، يظهر فيها ملمس حقيقي وتآكل خفيف وآثار طلاء. الألوان طبيعية ناعمة: لون الخشب الدافئ والأبيض المائل للصفرة والأخضر النباتي والأزرق الضبابي والمرجاني الناعم والأصفر الفاتح. الشعار صغير وحوله متّسع للتنفس، وبجانبه كلمة قصيرة جداً كاسم علامة بخط حديث صغير أنيق.",
+    "traits": ["شعار نباتي", "خط أبيض واحد", "ضربة طباشير", "خلفية ملموسة", "علامة تجارية"],
+    "good": [
+      "عناصر واضحة الخطوط تناسب خطاً واحداً: نبتة مونستيرا في أصيص، فنجان قهوة، ورقة جنكة، كرسي",
+      "صور عن النباتات أو القهوة أو الحِرف اليدوية: مدخل محل زهور، قهوة مقطّرة يدوياً، طاولة خزّاف",
+      "صور تريدها لافتةً لمتجر أو ملصقاً للتغليف أو قائمة طعام أو علامةً على بطاقة عمل"
+    ],
+    "poor": [
+      "صور تحتاج إلى مساحات لونية كبيرة أو تلوين كثيف: قوس قزح، أضواء المدينة ليلاً، حقول زهور ملوّنة",
+      "صور مزدحمة بالتفاصيل والخطوط يتشابك فيها الخط الأبيض الواحد: مدينة كاملة، آلات معقدة",
+      "الرغبة في شعار متجهي مثالي أو كرتون أو مجسّم أو رسم بطلاء كثيف"
+    ]
+  }
+}
