@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 323｜White-Line Emblem: keeps the photo and draws its subject as one small handmade brand emblem in a thin white monoline, like the sign of an independent plant shop, café, craft studio or lifestyle brand — a simplified, natural outline in chalk or paint-marker style with slight wobble, weight changes and uneven coverage, at most a few small colour touches. It sits on a quiet tactile ground such as warm wood grain, handmade paper or natural fibre paper with real texture and slight wear; a soft natural palette of warm wood, off-white, plant green, mist blue, soft coral and pale yellow; small in wide space, with a very short brand-style word in a small elegant modern type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-323 or asks for a white-line botanical emblem, chalk-marker logo or hand-drawn shop sign from a photo.",
-  "short_description": "白线徽记：把照片主体用一根会抖的白色单线画在木纹或手工纸底上，像小店的原创标识",
+  "short_description": "粗纤维纸底·手绘单线勾勒·咖啡馆杯垫：把照片主体用一根会抖的白色单线画在木纹或手工纸底上，像小店的原创标识",
   "zh-CN": {
-    "name": "白线徽记",
+    "name": "粗纤维纸底·手绘单线勾勒·咖啡馆杯垫",
+    "old_name": "白线徽记",
+    "open": "大风景通常铺满纸面，这款偏把它压成一枚小标，搁在粗纸正中。底下还印着细字。",
+    "points": [
+      {
+        "title": "细折线把纵深撑出来了",
+        "text": "机场跑道那张，尽头树林缩成一串细折线。近处标线却拉得又宽又斜。近的宽、远的细一对比，巴掌大的蓝线稿就显出几公里的纵深。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "最右边那根故意矮一截",
+        "text": "白桦林那张把密林压成四根树干，露着绿纸当树皮斑。左边三根齐刷刷的，最右边那根偏矮一截。缺了这一截，四根白条才显出林子的参差。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "提示词里有个「手绘误差」，管的是线条轻微抖动和覆盖不均。画徽标时把它写进去，再配粗纤维纸底，就能避开死板的矢量感。",
+    "trick_prompt": "将主体提炼为小型单色手绘徽标，放在粗纤维纸中央；用带手绘误差的单线勾勒，保留抖动和覆盖不均，下方配细字。",
+    "when": "拍风景、建筑或者器物的时候用：一艘渔船、一座长桥，或者一座海边小石龛。",
     "tagline": "保留原照片，把主体用一根白色单线画在有质感的底上，像一家小店的标识。",
     "look": "照片保持原样，设计部分用一根细细的白线勾出主体的简化轮廓，像粉笔或马克笔画的，有轻微抖动、粗细变化和不匀的覆盖，最多带几小块颜色，不填满。底不是白纸，而是低调的触感材料，比如暖色木纹、手工纸或天然纤维纸，看得见真实纹理、轻微磨损和颜料痕迹。颜色自然柔和：暖木色、米白、植物绿、雾蓝、柔珊瑚、浅黄。徽记小，周围留出呼吸空间；旁边一个极短的品牌式小字，用细小优雅的现代字体。",
     "traits": ["植物徽记", "白色单线", "粉笔笔触", "触觉底", "品牌标记"],
