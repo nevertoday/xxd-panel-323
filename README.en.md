@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 323｜White-Line Emblem
+# XXD Panel 323｜Coarse-Fibre Paper Base · Monoline Drawing · Café Coaster
 
 **Keeps your photo and draws the subject in one white line on a textured ground, like the sign of a small shop.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Big landscapes usually spread across the whole page. This one shrinks the view to a small emblem in the middle of coarse paper, with fine print below.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-02.png" alt="Fine zigzags build the depth"><br><strong>Fine zigzags build the depth</strong><br>In the airport runway image, the trees at the far end shrink to a string of fine zigzag lines. The runway markings nearby stretch wide and slant sharply. Set the broad near lines against the fine distant ones, and the palm-sized blue line drawing opens up into kilometres of depth.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="The far-right trunk is shorter on purpose"><br><strong>The far-right trunk is shorter on purpose</strong><br>In the birch forest image, the dense woods are pared down to four trunks, with the green paper showing through the white trunks as bark markings. The three on the left line up; the far-right one is deliberately shorter. That missing stretch is what gives the four white bars the uneven rhythm of a forest.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The prompt includes “hand-drawn imperfections”. It guides the slight wobble in the lines and their uneven coverage. Add it when making an emblem, then pair it with a coarse-fibre paper base to avoid a stiff vector look.
+
+Copy this line:
+
+> Reduce the subject to a small monochrome hand-drawn emblem, centred on coarse-fibre paper; use a monoline drawing with hand-drawn imperfections, keeping the wobble and uneven coverage, with fine print below.
+
+**When to use it:** Use this for landscapes, buildings or objects: a fishing boat, a long bridge, or a small seaside stone shrine.
+
+**Formerly:** White-Line Emblem<br>**Keywords:** Botanical emblem · White monoline · Chalk stroke · Tactile ground · Brand mark
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 323 prompt.
 
-- **What it looks like:** The photo stays as it is. The design traces a simplified outline of the subject in one thin white line, as if drawn in chalk or paint marker, with a slight wobble, changes in weight and uneven coverage, and at most a few small touches of colour, never filled in. The ground is not white paper but a quiet tactile material such as warm wood grain, handmade paper or natural fibre paper, with real texture, slight wear and traces of paint. Colours are natural and soft: warm wood, off-white, plant green, mist blue, soft coral and pale yellow. The emblem is small with room to breathe, beside one very short brand-style word in a small, elegant modern type.
-- **Keywords:** Botanical emblem · White monoline · Chalk stroke · Tactile ground · Brand mark
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

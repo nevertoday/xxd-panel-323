@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 323｜White-Line Emblem: keeps the photo and draws its subject as one small handmade brand emblem in a thin white monoline, like the sign of an independent plant shop, café, craft studio or lifestyle brand — a simplified, natural outline in chalk or paint-marker style with slight wobble, weight changes and uneven coverage, at most a few small colour touches. It sits on a quiet tactile ground such as warm wood grain, handmade paper or natural fibre paper with real texture and slight wear; a soft natural palette of warm wood, off-white, plant green, mist blue, soft coral and pale yellow; small in wide space, with a very short brand-style word in a small elegant modern type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-323 or asks for a white-line botanical emblem, chalk-marker logo or hand-drawn shop sign from a photo.",
+  "skill_description": "XXD Panel 323｜Coarse-Fibre Paper Base: keeps the photo and draws its subject as one small handmade brand emblem in a thin white monoline, like the sign of an independent plant shop, café, craft studio or lifestyle brand — a simplified, natural outline in chalk or paint-marker style with slight wobble, weight changes and uneven coverage, at most a few small colour touches. It sits on a quiet tactile ground such as warm wood grain, handmade paper or natural fibre paper with real texture and slight wear; a soft natural palette of warm wood, off-white, plant green, mist blue, soft coral and pale yellow; small in wide space, with a very short brand-style word in a small elegant modern type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-323 or asks for a white-line botanical emblem, chalk-marker logo or hand-drawn shop sign from a photo.",
   "short_description": "粗纤维纸底·手绘单线勾勒·咖啡馆杯垫：把照片主体用一根会抖的白色单线画在木纹或手工纸底上，像小店的原创标识",
   "zh-CN": {
     "name": "粗纤维纸底·手绘单线勾勒·咖啡馆杯垫",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "White-Line Emblem",
+    "name": "Coarse-Fibre Paper Base · Monoline Drawing · Café Coaster",
+    "old_name": "White-Line Emblem",
+    "open": "Big landscapes usually spread across the whole page. This one shrinks the view to a small emblem in the middle of coarse paper, with fine print below.",
+    "points": [
+      {
+        "title": "Fine zigzags build the depth",
+        "text": "In the airport runway image, the trees at the far end shrink to a string of fine zigzag lines. The runway markings nearby stretch wide and slant sharply. Set the broad near lines against the fine distant ones, and the palm-sized blue line drawing opens up into kilometres of depth.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "The far-right trunk is shorter on purpose",
+        "text": "In the birch forest image, the dense woods are pared down to four trunks, with the green paper showing through the white trunks as bark markings. The three on the left line up; the far-right one is deliberately shorter. That missing stretch is what gives the four white bars the uneven rhythm of a forest.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "The prompt includes “hand-drawn imperfections”. It guides the slight wobble in the lines and their uneven coverage. Add it when making an emblem, then pair it with a coarse-fibre paper base to avoid a stiff vector look.",
+    "trick_prompt": "Reduce the subject to a small monochrome hand-drawn emblem, centred on coarse-fibre paper; use a monoline drawing with hand-drawn imperfections, keeping the wobble and uneven coverage, with fine print below.",
+    "when": "Use this for landscapes, buildings or objects: a fishing boat, a long bridge, or a small seaside stone shrine.",
     "tagline": "Keeps your photo and draws the subject in one white line on a textured ground, like the sign of a small shop.",
     "look": "The photo stays as it is. The design traces a simplified outline of the subject in one thin white line, as if drawn in chalk or paint marker, with a slight wobble, changes in weight and uneven coverage, and at most a few small touches of colour, never filled in. The ground is not white paper but a quiet tactile material such as warm wood grain, handmade paper or natural fibre paper, with real texture, slight wear and traces of paint. Colours are natural and soft: warm wood, off-white, plant green, mist blue, soft coral and pale yellow. The emblem is small with room to breathe, beside one very short brand-style word in a small, elegant modern type.",
     "traits": ["Botanical emblem", "White monoline", "Chalk stroke", "Tactile ground", "Brand mark"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "白い線のエンブレム",
-    "tagline": "写真はそのままに、主役を質感のある地に白い一本線で描き、小さなお店の看板のようにします。",
+    "name": "繊維感のある紙・手描きの単線画・カフェのコースター",
+    "old_name": "白い線のエンブレム",
+    "open": "大きな風景は紙いっぱいに広げることが多いですが、このスタイルでは小さなマークに凝縮し、繊維感のある紙の中央に置いています。下には細い文字も印刷されています。",
+    "points": [
+      {
+        "title": "細い折れ線が奥行きをつくる",
+        "text": "滑走路の絵では、奥の森が細かな折れ線の連なりになっています。手前の標示線は幅広く、斜めに伸びています。近くは幅広く、遠くは細い。その対比で、手のひらほどの青い線画に、数キロ先まで続く奥行きが生まれています。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "いちばん右だけ、わざと低く",
+        "text": "白樺林の絵では、密林を4本の幹にまとめ、緑の紙を樹皮の斑点として見せています。左の3本はきちんとそろい、いちばん右の1本だけが少し低くなっています。この段差があるからこそ、4本の白い帯に森らしい不ぞろいさが出ています。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "プロンプトにある「手描きの誤差」は、線の小さな揺れや、塗りのむらを指します。ロゴを描くときにこの言葉を加え、繊維感のある紙を組み合わせると、かっちりしたベクター感を避けられます。",
+    "trick_prompt": "主役を小さな単色の手描きロゴにまとめ、繊維感のある紙の中央に配置する。手描きの誤差を加えた単線で描き、線の揺れと塗りのむらを残し、下に細い文字を添える。",
+    "when": "風景、建築、器物を撮った写真に使えます。漁船、長い橋、海辺の小さな石の祠などです。",
+    "tagline": "元の写真を残し、主役を白い1本の線で質感のある紙に描き、小さなお店の看板のように仕上げます。",
     "look": "写真はそのまま残し、デザイン側は主役の簡略な輪郭を細い白線一本でなぞります。チョークやペイントマーカーで描いたように少し揺れ、太さが変わり、のりにむらがあり、色はあっても小さく数か所だけで、塗りつぶしません。地は白い紙ではなく、温かな木目、手漉き紙、天然繊維の紙など控えめな手ざわりの素材で、本物の質感、わずかな擦れ、絵の具の跡が見えます。色は自然で柔らかく、木の色、生成り、植物の緑、霧のような青、柔らかなコーラル、淡い黄です。エンブレムは小さく、周りに息をつく余白があり、横にブランド表記のようなごく短い一語を、小さく上品なモダン書体で添えます。",
-    "traits": ["植物のエンブレム", "白い一本線", "チョークの筆致", "手ざわりの地", "ブランドマーク"],
+    "traits": ["植物のエンブレム", "白い単線", "チョークの筆跡", "触れたくなる紙の質感", "ブランドマーク"],
     "good": [
       "一本線でなぞりやすい、輪郭のはっきりした主役：鉢植えのモンステラ、コーヒーカップ、イチョウの葉、椅子",
       "植物、コーヒー、手仕事にまつわる写真：花屋の店先、ハンドドリップ、陶芸の作業台",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "흰 선 엠블럼",
-    "tagline": "원래 사진은 그대로 두고, 주인공을 질감 있는 바탕 위에 흰 선 하나로 그려 작은 가게 간판처럼 만듭니다.",
+    "name": "거친 섬유 종이 바탕 · 손그림 단선 윤곽 · 카페 컵받침",
+    "old_name": "흰 선 엠블럼",
+    "open": "넓은 풍경은 보통 종이를 가득 채우지만, 이 스타일은 풍경을 작은 표식 하나로 줄여 거친 종이 한가운데에 놓아요. 아래에는 작은 글씨도 인쇄돼 있어요.",
+    "points": [
+      {
+        "title": "가는 꺾은선이 깊이를 살려요",
+        "text": "공항 활주로 그림에서는 끝의 숲이 가는 꺾은선 한 줄기로 줄어들어요. 가까운 곳의 활주로 표시는 넓고 비스듬하게 뻗어 있고요. 가까운 활주로 표시는 넓고 먼 곳의 표시는 가늘게 보이는 대비 덕분에 손바닥만 한 파란 선화에도 몇 킬로미터의 깊이가 생겨요.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "맨 오른쪽 줄기만 일부러 짧게",
+        "text": "자작나무 숲 그림은 빽빽한 숲을 나무줄기 네 개로 줄이고, 초록 종이가 나무껍질 무늬처럼 드러나게 해요. 왼쪽 세 줄기는 가지런한데 맨 오른쪽 줄기만 조금 낮아요. 그 한 토막이 빠진 덕분에 흰 줄기 네 개에서 숲의 들쭉날쭉함이 드러나요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "프롬프트에 '손그림 오차'를 넣어 보세요. 선이 살짝 흔들리고 고르게 채워지지 않는 느낌을 만드는 말이에요. 엠블럼을 그릴 때 프롬프트에 이 표현을 넣고 거친 섬유 종이 바탕을 더하면 딱딱한 벡터 느낌을 피할 수 있어요.",
+    "trick_prompt": "주인공을 작은 단색 손그림 엠블럼으로 단순화해 거친 섬유 종이 중앙에 배치하고, 손그림 오차가 있는 단선 윤곽으로 그려 선의 흔들림과 고르지 않은 잉크 자국을 남기며, 아래에는 가는 글씨를 배치",
+    "when": "풍경이나 건축물, 사물을 담을 때 써 보세요. 어선 한 척, 긴 다리 하나, 또는 바닷가의 작은 돌 사당에 잘 어울려요.",
+    "tagline": "원본 사진은 그대로 두고, 주인공을 질감 있는 바탕 위에 흰 선 하나로 그려 작은 가게의 표식처럼 만들어요.",
     "look": "사진은 그대로 두고, 디자인 쪽은 주인공의 단순한 윤곽을 가는 흰 선 하나로 따라 그립니다. 분필이나 페인트 마커로 그린 듯 살짝 흔들리고 굵기가 달라지며 칠이 고르지 않고, 색은 있어도 작게 몇 군데뿐 면을 채우지 않습니다. 바탕은 흰 종이가 아니라 따뜻한 나뭇결, 한지 같은 수제 종이, 천연 섬유 종이 같은 차분한 촉감 재료로, 실제 질감과 살짝 닳은 흔적, 물감 자국이 보입니다. 색은 자연스럽고 부드럽게 나무색, 미색, 식물 초록, 안개 낀 파랑, 부드러운 코랄, 연노랑을 씁니다. 엠블럼은 작고 둘레에 숨 쉴 여백이 있으며, 옆에 브랜드 표기 같은 아주 짧은 한 단어를 작고 단정한 현대 서체로 붙입니다.",
-    "traits": ["식물 엠블럼", "흰 단선", "분필 필치", "촉감 있는 바탕", "브랜드 마크"],
+    "traits": ["식물 엠블럼", "흰색 단선", "분필 터치", "촉감이 느껴지는 바탕", "브랜드 마크"],
     "good": [
       "한 줄로 그리기 좋은 윤곽이 분명한 주인공: 화분 속 몬스테라, 커피잔, 은행잎, 의자",
       "식물, 커피, 수공예와 관련된 사진: 꽃집 앞, 핸드드립 커피, 도예 작업대",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "شعار الخط الأبيض",
-    "tagline": "يحتفظ بصورتك ويرسم عنصرها بخط أبيض واحد على خلفية ذات ملمس، كلافتة متجر صغير.",
+    "name": "ورق خشن · رسم يدوي أحادي الخط · قاعدة أكواب مقهى",
+    "old_name": "شعار الخط الأبيض",
+    "open": "غالباً ما تملأ المناظر الواسعة الصفحة. هنا، جرى اختزال المنظر إلى شعار صغير في وسط ورق خشن، وتحته كلمات صغيرة مطبوعة.",
+    "points": [
+      {
+        "title": "خطوط زاويّة رفيعة تصنع العمق",
+        "text": "في صورة مدرج المطار، تنكمش أشجار الغابة عند نهايته إلى سلسلة من الخطوط الزاويّة الرفيعة. أما علامات المدرج القريبة فتمتد عريضة ومائلة. هذا التباين بين العريض في المقدمة والرفيع في البعيد يمنح الرسم الخطي الأزرق الصغير عمقاً يمتد لعدة كيلومترات.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "الجذع الأخير أقصر عمداً",
+        "text": "في صورة غابة البتولا، اختُزلت الغابة الكثيفة إلى أربعة جذوع، ويظهر الورق الأخضر كبقع على اللحاء. الجذوع الثلاثة على اليسار مصطفّة بانتظام، أما الأخير على اليمين فأقصر قليلاً. هذا النقص هو ما يجعل الجذوع البيضاء الأربعة تبدو متفاوتة مثل الغابة.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "في الموجّه عبارة «تفاوت الرسم اليدوي»، وهي تضبط اهتزاز الخطوط الخفيف وعدم انتظام تغطيتها. أضفها عند رسم شعار، مع خلفية من ورق خشن الألياف، لتتجنب مظهر المتجهات الجامد.",
+    "trick_prompt": "اختزل العنصر الرئيسي في شعار صغير أحادي اللون مرسوم يدوياً، وضعه في وسط ورق خشن الألياف؛ استخدم رسماً خطياً يدوياً بخط واحد مع تفاوت الرسم اليدوي، مع الحفاظ على اهتزاز الخطوط وعدم انتظام تغطيتها، وأضف كلمات صغيرة أسفله.",
+    "when": "استخدمه عند تصوير المناظر أو المباني أو الأشياء: قارب صيد، أو جسر طويل، أو مزار حجري صغير بجانب البحر.",
+    "tagline": "يحافظ على الصورة الأصلية ويرسم العنصر الرئيسي بخط أبيض واحد على سطح ذي ملمس، كأنه لافتة متجر صغير.",
     "look": "تبقى الصورة كما هي، ويتتبّع التصميم خطاً خارجياً مبسّطاً للعنصر بخط أبيض رفيع واحد، كأنه مرسوم بالطباشير أو بقلم طلاء، فيه ارتعاش خفيف وتفاوت في السماكة وتغطية غير متساوية، مع لمسات لونية صغيرة قليلة في أقصى حد ومن دون ملء. الخلفية ليست ورقاً أبيض بل خامة ملموسة هادئة كعروق الخشب الدافئة أو الورق اليدوي أو ورق الألياف الطبيعية، يظهر فيها ملمس حقيقي وتآكل خفيف وآثار طلاء. الألوان طبيعية ناعمة: لون الخشب الدافئ والأبيض المائل للصفرة والأخضر النباتي والأزرق الضبابي والمرجاني الناعم والأصفر الفاتح. الشعار صغير وحوله متّسع للتنفس، وبجانبه كلمة قصيرة جداً كاسم علامة بخط حديث صغير أنيق.",
-    "traits": ["شعار نباتي", "خط أبيض واحد", "ضربة طباشير", "خلفية ملموسة", "علامة تجارية"],
+    "traits": ["شارة نباتية", "خط أبيض أحادي", "أثر طباشيري", "سطح ملمسي", "علامة تجارية"],
     "good": [
       "عناصر واضحة الخطوط تناسب خطاً واحداً: نبتة مونستيرا في أصيص، فنجان قهوة، ورقة جنكة، كرسي",
       "صور عن النباتات أو القهوة أو الحِرف اليدوية: مدخل محل زهور، قهوة مقطّرة يدوياً، طاولة خزّاف",
